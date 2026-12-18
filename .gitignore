@@ -1,0 +1,18 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.log
+# rapport HTML SchemaSpy (regenerable) : on garde seulement le PNG et le PDF
+dvdshop/docs/schema/*
+!dvdshop/docs/schema/dvdshop-schema.png
+!dvdshop/docs/schema/dvdshop-schema.pdf
+
+# autres projets du dossier, hors de ce rendu
+JeeJpaSpring/
+Personnal_tps/
+
+# fichiers d outils locaux
+CLAUDE.md
+.claude/
+AGENTS.md
