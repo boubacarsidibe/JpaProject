@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 import java.sql.Timestamp;
 
 @Entity
-@Table(name = "actor", schema = "stock")
+@Table(name = "actor", catalog = "stock")
 public class Actor {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

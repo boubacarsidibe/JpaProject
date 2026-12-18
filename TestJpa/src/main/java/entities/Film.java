@@ -5,7 +5,7 @@ import java.math.BigDecimal;
 import java.sql.Timestamp;
 
 @Entity
-@Table(name = "film", schema = "stock")
+@Table(name = "film", catalog = "stock")
 public class Film {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

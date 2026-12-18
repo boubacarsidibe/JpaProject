@@ -7,6 +7,17 @@
     <class>entities.FilmText</class>
     <class>entities.Language</class>
     <class>entities.Category</class>
+    <class>entities.Country</class>
+    <class>entities.City</class>
+    <class>entities.Address</class>
+    <class>entities.Store</class>
+    <class>entities.Staff</class>
+    <class>entities.Customer</class>
+    <class>entities.Inventory</class>
+    <class>entities.Rental</class>
+    <class>entities.Payment</class>
+    <class>entities.FilmActor</class>
+    <class>entities.FilmCategory</class>
     <properties>
       <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/stock?serverTimezone=UTC"/>
       <property name="jakarta.persistence.jdbc.user" value="root"/>

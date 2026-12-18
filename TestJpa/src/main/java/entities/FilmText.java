@@ -3,7 +3,7 @@ package entities;
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "film_text", schema = "stock")
+@Table(name = "film_text", catalog = "stock")
 public class FilmText {
     @Id
     @Column(name = "film_id")

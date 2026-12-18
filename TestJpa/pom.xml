@@ -9,6 +9,7 @@
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <exec.mainClass>app.ListActeur</exec.mainClass>
   </properties>
   <dependencies>
     <dependency>
@@ -28,7 +29,7 @@
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>exec-maven-plugin</artifactId>
         <version>3.5.0</version>
-        <configuration><mainClass>app.ListActeur</mainClass></configuration>
+        
       </plugin>
     </plugins>
   </build>
